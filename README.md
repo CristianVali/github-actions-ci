@@ -47,3 +47,13 @@ The exact commands are in the next sections.
 | `cloudbuild.yaml` | `.github/workflows/ci.yml` |
 | trigger set in the console | `on: push` written in the file |
 | each step is a container | steps run on one virtual machine |
+
+## Pipeline in action
+
+The pipeline history: a green run, a deliberately broken test (red), and the fix (green).
+
+![Actions history](docs/actions-history.png)
+
+When a test fails, the pipeline stops at `Run tests` and the `Build Docker image` step is skipped:
+
+![Failed run](docs/failed-run.png)
